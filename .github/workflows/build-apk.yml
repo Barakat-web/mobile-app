@@ -32,7 +32,7 @@ jobs:
 
       - name: Build APK with Flet
         run: |
-          flet build apk --project "ShopManager" --product "إدارة المبيعات والمخزون" --org "com.barakat.shopmanager" --build-version "2.1.0" --build-number 1 --no-rich-output
+          yes | flet build apk --project "ShopManager" --product "إدارة المبيعات والمخزون" --org "com.barakat.shopmanager" --build-version "2.1.0" --build-number 1 --no-rich-output
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
