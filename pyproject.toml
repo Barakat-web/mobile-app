@@ -1,0 +1,21 @@
+[project]
+name = "shop-manager"
+version = "2.1.0"
+description = "نظام إدارة المبيعات والمخزون (مبسط) - نسخه موبايل"
+authors = [{ name = "Barakat S. Barakat" }]
+dependencies = [
+    "flet",
+    "sqlalchemy",
+    "reportlab",
+    "arabic-reshaper",
+    "python-bidi",
+]
+
+[tool.flet]
+org = "com.barakat.shopmanager"
+product = "إدارة المبيعات والمخزون"
+company = "ShopManager"
+copyright = "Copyright (C) 2026"
+
+[tool.flet.app]
+path = "src"
