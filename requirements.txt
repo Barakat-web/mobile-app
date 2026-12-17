@@ -1,4 +1,4 @@
-flet<1.0.0
+flet
 sqlalchemy
 reportlab
 arabic-reshaper
